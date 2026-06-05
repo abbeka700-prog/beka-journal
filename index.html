@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beka Journal - Professional Trading Analytics & Log</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-glow">⚡</span>
+                <h1>Beka <span class="gradient-text">Journal</span></h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-link active" data-page="home">Home</button>
+                <button class="nav-link" onclick="document.getElementById('features-section').scrollIntoView({behavior: 'smooth'})">Features</button>
+                <button class="nav-link" onclick="document.getElementById('pricing-section').scrollIntoView({behavior: 'smooth'})">Pricing</button>
+                <button class="nav-link special-btn jump-to-app">Launch Journal</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="viewport">
+
+        <section id="view-home" class="view-section active">
+            
+            <div class="hero-section fade-in">
+                <div class="hero-badge">System Status: V2.6 Production Stable</div>
+                <h1 class="hero-title">Stop Guessing. <br>Start <span class="gradient-text">Journaling.</span></h1>
+                <p class="hero-subtitle">Beka Journal tracks your edge, eliminates emotional biases, and optimizes your risk-to-reward ratio automatically. Built for professional traders.</p>
+                <div class="hero-actions">
+                    <button class="cta-primary jump-to-app">Start Journaling Free</button>
+                    <button class="cta-secondary" onclick="document.getElementById('features-section').scrollIntoView({behavior: 'smooth'})">See How It Works</button>
+                </div>
+            </div>
+
+            <div class="preview-container fade-in">
+                <div class="floating-card c1">📈 Win Rate: 68.4%</div>
+                <div class="floating-card c2">💰 Net PnL: +$4,250.00</div>
+                <div class="floating-card c3">🛡️ Max Drawdown: -1.2%</div>
+            </div>
+
+            <div class="metrics-bar reveal reveal-up">
+                <div class="metric-item"><h3>$42M+</h3><p>Trading Volume Tracked</p></div>
+                <div class="metric-item"><h3>140K+</h3><p>Executed Trades Logged</p></div>
+                <div class="metric-item"><h3>99.9%</h3><p>Local Storage Uptime</p></div>
+            </div>
+
+            <section id="features-section" class="section-wrapper">
+                <div class="section-header reveal reveal-up">
+                    <span class="sub-title">Core Ecosystem</span>
+                    <h2>Engineered for Alpha Generation</h2>
+                    <p>Everything you need to turn raw execution data into actionable statistics.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal reveal-up delay-100">
+                        <div class="feat-icon">📊</div>
+                        <h3>Advanced Metrics Dashboard</h3>
+                        <p>Track your mathematical expectancy down to the exact asset class, day of the week, and holding timeframe.</p>
+                    </div>
+                    <div class="feature-card reveal reveal-up delay-200">
+                        <div class="feat-icon">🧠</div>
+                        <h3>Psychology & Mistake Audits</h3>
+                        <p>Isolate cognitive errors like FOMO or revenge trading to see exactly how much money they cost you over time.</p>
+                    </div>
+                    <div class="feature-card reveal reveal-up delay-300">
+                        <div class="feat-icon">⚡</div>
+                        <h3>Instant Execution Engine</h3>
+                        <p>A beautifully minimalist data logging desk designed to let you track your trades in under ten seconds.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-wrapper alternate-bg">
+                <div class="section-header reveal reveal-up">
+                    <span class="sub-title">The Blueprint</span>
+                    <h2>Three Steps to Consistency</h2>
+                </div>
+                <div class="steps-container">
+                    <div class="step-box reveal reveal-up delay-100">
+                        <div class="step-num">01</div>
+                        <h4>Log the Execution</h4>
+                        <p>Input your asset pairs, entry parameters, risk sizes, and psychological tags into the clean trading interface.</p>
+                    </div>
+                    <div class="step-box reveal reveal-up delay-200">
+                        <div class="step-num">02</div>
+                        <h4>Analyze the Edge</h4>
+                        <p>Let Beka Journal process your database to output live metrics like win rate, average risk-to-reward, and net curves.</p>
+                    </div>
+                    <div class="step-box reveal reveal-up delay-300">
+                        <div class="step-num">03</div>
+                        <h4>Scale with Confidence</h4>
+                        <p>Eliminate losing strategies, refine your execution habits, and scale your lot sizing based on hard statistical facts.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="pricing-section" class="section-wrapper">
+                <div class="section-header reveal reveal-up">
+                    <span class="sub-title">Flexible Pricing</span>
+                    <h2>Choose Your Level of Performance</h2>
+                    <p>Transparent pricing designed to scale alongside your trading capital.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="price-card reveal reveal-up delay-100">
+                        <h4>Free Tier</h4>
+                        <div class="price-amount">$0<span>/forever</span></div>
+                        <p>Perfect for exploring data parameters.</p>
+                        <ul>
+                            <li>✓ Complete Ledger Storage</li>
+                            <li>✓ Core Performance KPIs</li>
+                            <li>✓ Client-Side Privacy Security</li>
+                        </ul>
+                        <button class="price-btn jump-to-app">Launch Free Web App</button>
+                    </div>
+                    <div class="price-card premium reveal reveal-scale delay-200">
+                        <div class="popular-tag">Most Popular</div>
+                        <h4>Pro Trader</h4>
+                        <div class="price-amount">$29<span>/month</span></div>
+                        <p>For dedicated scaling market operators.</p>
+                        <ul>
+                            <li>✓ Unlimited Historical Database</li>
+                            <li>✓ Automated Advanced Insights</li>
+                            <li>✓ Psychological Error Auditing</li>
+                            <li>✓ Multi-Account Performance Split</li>
+                        </ul>
+                        <button class="price-btn active jump-to-app">Upgrade to Pro</button>
+                    </div>
+                    <div class="price-card reveal reveal-up delay-300">
+                        <h4>Institutional</h4>
+                        <div class="price-amount">$89<span>/month</span></div>
+                        <p>For high-frequency funds and firms.</p>
+                        <ul>
+                            <li>✓ Advanced API Integrations</li>
+                            <li>✓ Deep Vector Strategy Models</li>
+                            <li>✓ Direct Proprietary CSV Data Export</li>
+                        </ul>
+                        <button class="price-btn jump-to-app">Contact Sales</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="closing-cta reveal reveal-scale">
+                <div class="cta-content">
+                    <h2>Ready to Build a Sustainable Edge?</h2>
+                    <p>Join thousands of disciplined systematic traders globally leveraging the power of Beka Journal.</p>
+                    <button class="cta-primary jump-to-app">Launch Free Desktop Workspace</button>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <p>© 2026 Beka Journal. All rights reserved. Built for professional portfolio presentation purposes.</p>
+            </footer>
+
+        </section>
+
+        <section id="view-app" class="view-section hidden">
+            <div class="workspace-wrapper">
+                <div class="workspace-sidebar">
+                    <div class="sidebar-header">
+                        <h2>New Journal Entry</h2>
+                        <p>Fill out execution variables manually.</p>
+                    </div>
+                    <form id="journal-form">
+                        <div class="field-group">
+                            <label>Asset Symbol</label>
+                            <input type="text" id="asset" placeholder="e.g., NAS100, EURUSD" required>
+                        </div>
+                        <div class="field-row">
+                            <div class="field-group">
+                                <label>Direction</label>
+                                <select id="direction">
+                                    <option value="LONG">LONG (Buy)</option>
+                                    <option value="SHORT">SHORT (Sell)</option>
+                                </select>
+                            </div>
+                            <div class="field-group">
+                                <label>Outcome</label>
+                                <select id="outcome">
+                                    <option value="WIN">WIN</option>
+                                    <option value="LOSS">LOSS</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field-group">
+                            <label>Net Profit / Loss ($)</label>
+                            <input type="number" id="pnl-val" placeholder="e.g., 500 or -200" required>
+                        </div>
+                        <div class="field-group">
+                            <label>Execution Notes</label>
+                            <textarea id="notes" rows="4" placeholder="Describe context, emotions, or rules broken..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-journal-btn">Log Trade Entry</button>
+                    </form>
+                </div>
+                <div class="workspace-feed">
+                    <div class="feed-stats">
+                        <div class="stat-box">
+                            <span>Total Logs</span>
+                            <h2 id="total-trades">0</h2>
+                        </div>
+                        <div class="stat-box">
+                            <span>Win Rate</span>
+                            <h2 id="win-rate" class="accent-text">0%</h2>
+                        </div>
+                        <div class="stat-box">
+                            <span>Net Balance</span>
+                            <h2 id="net-pnl">$0.00</h2>
+                        </div>
+                    </div>
+                    <div class="ledger-box">
+                        <div class="ledger-header">
+                            <h3>Live Journal Sheet</h3>
+                            <div class="ledger-actions">
+                                <button id="export-btn" class="secondary-btn">Export to CSV</button>
+                                <button id="wipe-btn" class="wipe-btn">Reset Database</button>
+                            </div>
+                        </div>
+                        <div class="table-scroll">
+                            <table>
+                               <thead>
+                                   <tr>
+                                       <th>Date</th>
+                                       <th>Asset</th>
+                                       <th>Type</th>
+                                       <th>Result</th>
+                                       <th>Profit/Loss</th>
+                                       <th>Notes</th>
+                                   </tr>
+                               </thead>
+                               <tbody id="ledger-rows"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
